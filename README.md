@@ -35,3 +35,7 @@ Edit `hooks/swears.ts`. It matches whole words, so "class" and "cocktail" are sa
 ```
 claude plugin test .
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
