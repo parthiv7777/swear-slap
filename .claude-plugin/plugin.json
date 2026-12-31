@@ -1,0 +1,1 @@
+{ "name": "swear-slap", "version": "0.1.0", "description": "Slaps you on screen when your prompt contains a swear word", "types": "./types/index.d.ts" }

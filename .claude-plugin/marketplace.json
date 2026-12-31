@@ -1,0 +1,5 @@
+{
+  "name": "swear-slap",
+  "owner": { "name": "parthiv7777" },
+  "plugins": [{ "name": "swear-slap", "source": "./" }]
+}
